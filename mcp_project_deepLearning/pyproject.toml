@@ -1,0 +1,14 @@
+[project]
+name = "mcp-project-deeplearning"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "anthropic>=0.69.0",
+    "arxiv>=2.2.0",
+    "mcp>=1.17.0",
+    "nest-asyncio>=1.6.0",
+    "python-dotenv>=1.1.1",
+    "uv>=0.9.2",
+]
